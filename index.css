@@ -1,0 +1,135 @@
+body {
+  font-family: 'Lato', sans-serif;
+  background: url('123.png') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;/* remove default margin ni sya diri */
+}
+
+.divtop {
+  text-align: center;
+  border-style: hidden;
+  background-color: #fff7f7;
+  display: flex;
+  justify-content: center;
+}
+
+
+nav {
+  font-size: 16px;
+  font-family: 'Lato', sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff00;
+  text-align: center; 
+  box-shadow: 0 2px 4px rgb(59, 53, 53);
+  margin-left: 490px;
+  margin-right: 480px;
+  border-style:hidden;
+  border-radius: 25px;
+}
+
+.bonanovasc-regular {
+  font-family: "Bona Nova SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.logo {
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 52px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  margin-top: 100px;
+  margin-left: 525px;
+  margin-right: 350px;
+}
+.logo:hover {
+  color: #000000;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #fcfcfc;
+  font-weight: 500;
+}
+
+ul li a:hover, .active {
+  color: #000000;
+}
+
+.ambot {
+  height: 120px;
+  border-style: hidden;
+  border-radius: 25px;
+  text-align: center;
+  margin-top: 50px;
+  margin-left:400px;
+  margin-right: 400px;
+  padding-top: 1px;
+  background: rgba(255, 255, 255, 0.295);
+}
+
+.ambot h1 {
+  font-family: 'Playfair Display', serif;
+  color: #ffffff;
+  font-size: 32px;
+}
+
+
+.lavishly-yours-regular{
+  text-align: center;
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 62px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0); 
+  margin-left: 350px;
+  margin-right: 350px;
+  color: rgb(255, 255, 255);
+  padding: 30px 20px;
+  margin-top: 50px;
+}
+
+.lavishly-yours-regular h1 {
+  margin: 0;
+  font-size: 62px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/*potangina tarongon ang background opacity */
+
+.bottomrighttitle {
+  position: absolute;
+  bottom: 80px;
+  left: 100px;
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #ffffff;
+}
+.pbrt {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: #ffffff;
+  margin-top: -20px;
+  margin-bottom: 40px;
+}
+
+.shop-box{
+  border-style: hidden;
+  background: rgb(255, 255, 255); 
+  padding: 10px 20px;
+  color: black;
+  text-decoration:none;
+  font-family: "Bona Nova SC", serif;
+}

@@ -1,0 +1,91 @@
+body {
+  font-family: 'Lato', sans-serif;
+  background: url('123.png') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;/* remove default margin ni sya diri */
+}
+
+.divtop {
+  text-align: center;
+  border-style: hidden;
+  background-color: #fff7f7;
+  display: flex;
+  justify-content: center;
+}
+
+
+nav {
+  font-size: 16px;
+  font-family: 'Lato', sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff00;
+  text-align: center; 
+  box-shadow: 0 2px 4px rgb(59, 53, 53);
+  margin-left: 490px;
+  margin-right: 480px;
+  border-style:hidden;
+  border-radius: 25px;
+}
+
+.bonanovasc-regular {
+  font-family: "Bona Nova SC", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.logo {
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 52px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  margin-top: 100px;
+  margin-left: 525px;
+  margin-right: 350px;
+}
+.logo:hover {
+  color: #000000;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #fcfcfc;
+  font-weight: 500;
+}
+
+ul li a:hover, .active {
+  color: #000000;
+}
+
+.reviews {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.reviews h1 {
+  font-family: 'Playfair Display', serif;
+  color: #b94d6f;
+  font-size: 40px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.card h3 {
+  margin-top: 0;
+  color: #b94d6f;
+}
